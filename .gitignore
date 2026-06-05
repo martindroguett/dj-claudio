@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pyc
+__pycache__/
+.cache/
+.spotify_cache
+.tags_cache.json
+.logs/
+.DS_Store
+*.db
+*.sqlite3
+venv/
+.venv/
+.idea/
+.vscode/
